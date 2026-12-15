@@ -1,6 +1,6 @@
 # Eslam Abdelhamid Elsayed Elhanafy
 
-**IT Specialist · Technical Support · Helpdesk** — Beheira, Egypt
+**IT Engineer · Technical Support · Helpdesk** — Beheira, Egypt
 
 I support Windows environments, hardware, printers, CCTV and small networks, and I build small Python and Android tools when a job needs one.
 
