@@ -6,7 +6,7 @@ I support Windows environments, hardware, printers, CCTV and small networks, and
 
 - Portfolio and CV: https://eslam-work-hub.github.io/
 - LinkedIn: https://www.linkedin.com/in/eslam-abdelhamid-elsayed-elhanafy
-- Email: plutomanpluto@gmail.com
+- Email: eslam.abdelhamid.elhanafy@gmail.com
 
 ## Selected projects
 
